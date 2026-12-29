@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "browser-kit"
+version = "0.1.0"
+description = "Config-driven browser capture, page checks, locale QA and change diffs"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["playwright>=1.40"]
+
+[project.scripts]
+browser-kit = "browser_kit.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["browser_kit*"]

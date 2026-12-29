@@ -1,0 +1,44 @@
+{
+  "name": "check-example",
+  "kind": "check",
+  "viewport": {"width": 1280, "height": 900},
+  "timeout_ms": 20000,
+  "retries": 1,
+  "pages": [
+    {
+      "id": "product",
+      "url": "https://example.com/product",
+      "wait_for": "body",
+      "notes": "Change the URL and the checks for your page.",
+      "checks": [
+        {
+          "name": "Manufacturer name",
+          "kind": "selector",
+          "selector": ".manufacturer",
+          "required": true
+        },
+        {
+          "name": "Contact email",
+          "kind": "regex",
+          "pattern": "[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}",
+          "ignore_case": true,
+          "required": true
+        },
+        {
+          "name": "EU responsible person",
+          "kind": "text",
+          "pattern": "responsible person",
+          "ignore_case": true,
+          "required": true
+        },
+        {
+          "name": "Safety warnings",
+          "kind": "text",
+          "pattern": "warning",
+          "ignore_case": true,
+          "required": false
+        }
+      ]
+    }
+  ]
+}

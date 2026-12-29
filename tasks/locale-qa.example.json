@@ -1,0 +1,27 @@
+{
+  "name": "locale-qa-example",
+  "kind": "locale_qa",
+  "viewport": {"width": 1280, "height": 900},
+  "timeout_ms": 20000,
+  "retries": 1,
+  "reference_locale": "en",
+  "untranslated_min_length": 25,
+  "glossary": {
+    "de": {
+      "must_contain": ["Sicherheitshinweise"],
+      "must_not_contain": ["Coming soon"]
+    }
+  },
+  "pages": [
+    {
+      "id": "home-en",
+      "locale": "en",
+      "url": "https://example.com/"
+    },
+    {
+      "id": "home-de",
+      "locale": "de",
+      "url": "https://example.com/de/"
+    }
+  ]
+}

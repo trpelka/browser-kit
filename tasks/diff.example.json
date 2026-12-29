@@ -1,0 +1,15 @@
+{
+  "name": "diff-example",
+  "kind": "diff",
+  "viewport": {"width": 1280, "height": 900},
+  "timeout_ms": 20000,
+  "retries": 1,
+  "pages": [
+    {
+      "id": "example-home",
+      "url": "https://example.com/",
+      "wait_for": "body",
+      "notes": "Run again later. The tool compares the page text with the last snapshot."
+    }
+  ]
+}
